@@ -1,30 +1,38 @@
 <!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Everlong</title><style>
-:root{--bg:#faf8f4;--fg:#222;--mut:#6b6b6b;--ac:#8a2b1d;--line:#e4dfd5;--card:#fff}
+:root{--bg:#faf8f4;--fg:#222;--mut:#6b6b6b;--ac:#8a2b1d;--line:#e4dfd5;--card:#fff;--gap:1.15rem}
 @media(prefers-color-scheme:dark){:root{--bg:#161514;--fg:#e8e4dc;--mut:#9a958b;--ac:#e08a73;--line:#2e2c29;--card:#1d1c1a}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 Georgia,'Iowan Old Style',serif}
-a{color:var(--ac)}main{max-width:720px;margin:0 auto;padding:2rem 1.2rem 4rem}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 Georgia,'Iowan Old Style',serif}
+a{color:var(--ac)}main{max-width:700px;margin:0 auto;padding:2rem 1.2rem 4rem}
 header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
-h1{font-size:2rem;line-height:1.2;margin:.2rem 0 .6rem}.mut{color:var(--mut);font-size:.9rem;font-family:system-ui,sans-serif}
-img{max-width:100%;height:auto;border-radius:4px}article p{margin:1.05em 0}blockquote{border-left:3px solid var(--line);margin:1em 0;padding:.1em 1em;color:var(--mut)}
-.nota{font-style:italic;color:var(--mut);font-size:.95rem;border-bottom:1px solid var(--line);padding-bottom:1rem}
+h1{font-size:2rem;line-height:1.2;margin:.2rem 0 .8rem}.mut{color:var(--mut);font-size:.9rem;font-family:system-ui,sans-serif}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.2rem 0 .8rem}article h3{font-size:1.25rem;line-height:1.3;margin:1.9rem 0 .7rem}article h4{font-size:1.08rem;line-height:1.3;margin:1.6rem 0 .6rem;font-style:italic}
+article p{margin:0 0 var(--gap)}article ul,article ol{margin:0 0 var(--gap);padding-left:1.5rem}article li{margin:.3rem 0}article li>p{margin:0}
+article img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:1.6rem auto;border-radius:6px}
+article p>a>img,article p>img{margin:.4rem auto}
+blockquote{border-left:3px solid var(--line);margin:0 0 var(--gap);padding:.1em 1.1em;color:var(--mut)}blockquote p{margin:.5rem 0}
+article hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.embed{margin:1.6rem 0 .3rem}.embed iframe{display:block;width:100%;border:0;border-radius:12px;background:var(--card)}
+.embed.video iframe{aspect-ratio:16/9;height:auto}
+p.abrir{font:.8rem system-ui,sans-serif;margin:0 0 1.6rem;color:var(--mut)}p.abrir a{color:var(--mut)}
+.nota{font-style:italic;color:var(--mut);font-size:.95rem;border-bottom:1px solid var(--line);padding-bottom:1rem;margin:0 0 1.4rem}
 input[type=search]{width:100%;padding:.7rem .9rem;font:1rem system-ui,sans-serif;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
 .filtros{display:flex;gap:.6rem;flex-wrap:wrap;margin:.8rem 0 1.4rem;font:.9rem system-ui,sans-serif}.filtros label{cursor:pointer}
 h2.anio{font-size:1.3rem;border-bottom:1px solid var(--line);margin:2rem 0 .6rem;padding-bottom:.2rem}
 ul.lista{list-style:none;padding:0;margin:0}ul.lista li{padding:.35rem 0;display:flex;gap:.8rem;align-items:baseline}
 .f{flex:0 0 5.2rem;color:var(--mut);font:.82rem system-ui,sans-serif}.b{font:.7rem system-ui,sans-serif;color:var(--mut);border:1px solid var(--line);border-radius:4px;padding:0 .3rem;margin-left:.4rem}
 .tag{font:.75rem system-ui,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:.05rem .55rem;margin-right:.3rem;color:var(--mut)}
+p.tags{margin:0 0 1.6rem}
 nav.pie{margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem;font:.95rem system-ui,sans-serif}
 </style><main>
 <header class="site"><a href="../index.html">← Todos los textos</a></header>
 <article><h1>Everlong</h1><p class="nota">Publicada el 21 de marzo de 2019 en Otro pinche blog de fútbol.</p>
-<p><span class="tag">Foo Fighters</span><span class="tag">Timar</span><span class="tag">Everlong</span><span class="tag">Bluegrass</span><span class="tag">Abigail Washburn</span><span class="tag">Bela Fleck</span></p><p>Hay un parte en la letra de "<a href="https://www.youtube.com/watch?v=eBG7P-K-r1Y">Everlong</a>" de los Foo Fighters que dice así:</p>
+<p class="tags"><span class="tag">Foo Fighters</span><span class="tag">Timar</span><span class="tag">Everlong</span><span class="tag">Bluegrass</span><span class="tag">Abigail Washburn</span><span class="tag">Bela Fleck</span></p><p>Hay un parte en la letra de "<a href="https://www.youtube.com/watch?v=eBG7P-K-r1Y">Everlong</a>" de los Foo Fighters que dice así:</p>
 <p><em>"And I wonder</em></p>
 <p><em>When I sing along with you</em></p>
 <p><em>If everything could ever feel this real forever</em></p>
 <p><em>If anything could ever be this good again"</em></p>
 <p>Cuando veo a <a href="https://www.youtube.com/watch?v=jndnEosYpqo">Bela Fleck</a> y su esposa <a href="https://www.youtube.com/watch?v=5rDrPBzJo5o">Abigail Wishburn</a>, entiendo a que se refería Dave Grohl cuando compuso esa canción, aunque sin voz, los veo cantando en sintonía.</p>
-<h1 id="se-produjo-un-error">Se produjo un error.</h1>
-<p>No se puede ejecutar JavaScript.</p>
+<div class="embed video"><iframe src="https://www.youtube-nocookie.com/embed/WWIfFIEeZjw" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="Video de YouTube"></iframe></div><p class="abrir"><a href="https://www.youtube.com/watch?v=WWIfFIEeZjw">▶ Ver en YouTube</a></p>
 <p>También lo entiendo en los escritores que son pareja, que se editan, se corrigen, se citan, se recuerdan pasajes y anécdotas. Que guardan silencio mientras leen juntos, sin importunarse.</p>
 <p>Lo veo en los bailarines que son pareja, que pisan al compás, que tamborilean ritmos aprendidos de manera conjunta, que saben donde cae el cuerpo en una levantada, que se abrazan con la justa fuerza para saberse uno.</p>
 <p>Pero la sociedad y las personas se cansaron del lenguaje que existía entre una pareja de enamorados, se cansaron de sentirse excluidas, de no comprender esas señas, esos guiños, desde entonces dejamos de pensar en la palabra <strong><a href="https://www.jornada.com.mx/2018/09/08/cultura/a06n1cul#">timar</a></strong> como algo propio del amor y lo convertimos en un engaño, un hurto.</p>

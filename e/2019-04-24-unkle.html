@@ -1,23 +1,32 @@
 <!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UNKLE</title><style>
-:root{--bg:#faf8f4;--fg:#222;--mut:#6b6b6b;--ac:#8a2b1d;--line:#e4dfd5;--card:#fff}
+:root{--bg:#faf8f4;--fg:#222;--mut:#6b6b6b;--ac:#8a2b1d;--line:#e4dfd5;--card:#fff;--gap:1.15rem}
 @media(prefers-color-scheme:dark){:root{--bg:#161514;--fg:#e8e4dc;--mut:#9a958b;--ac:#e08a73;--line:#2e2c29;--card:#1d1c1a}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 Georgia,'Iowan Old Style',serif}
-a{color:var(--ac)}main{max-width:720px;margin:0 auto;padding:2rem 1.2rem 4rem}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 Georgia,'Iowan Old Style',serif}
+a{color:var(--ac)}main{max-width:700px;margin:0 auto;padding:2rem 1.2rem 4rem}
 header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
-h1{font-size:2rem;line-height:1.2;margin:.2rem 0 .6rem}.mut{color:var(--mut);font-size:.9rem;font-family:system-ui,sans-serif}
-img{max-width:100%;height:auto;border-radius:4px}article p{margin:1.05em 0}blockquote{border-left:3px solid var(--line);margin:1em 0;padding:.1em 1em;color:var(--mut)}
-.nota{font-style:italic;color:var(--mut);font-size:.95rem;border-bottom:1px solid var(--line);padding-bottom:1rem}
+h1{font-size:2rem;line-height:1.2;margin:.2rem 0 .8rem}.mut{color:var(--mut);font-size:.9rem;font-family:system-ui,sans-serif}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.2rem 0 .8rem}article h3{font-size:1.25rem;line-height:1.3;margin:1.9rem 0 .7rem}article h4{font-size:1.08rem;line-height:1.3;margin:1.6rem 0 .6rem;font-style:italic}
+article p{margin:0 0 var(--gap)}article ul,article ol{margin:0 0 var(--gap);padding-left:1.5rem}article li{margin:.3rem 0}article li>p{margin:0}
+article img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:1.6rem auto;border-radius:6px}
+article p>a>img,article p>img{margin:.4rem auto}
+blockquote{border-left:3px solid var(--line);margin:0 0 var(--gap);padding:.1em 1.1em;color:var(--mut)}blockquote p{margin:.5rem 0}
+article hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.embed{margin:1.6rem 0 .3rem}.embed iframe{display:block;width:100%;border:0;border-radius:12px;background:var(--card)}
+.embed.video iframe{aspect-ratio:16/9;height:auto}
+p.abrir{font:.8rem system-ui,sans-serif;margin:0 0 1.6rem;color:var(--mut)}p.abrir a{color:var(--mut)}
+.nota{font-style:italic;color:var(--mut);font-size:.95rem;border-bottom:1px solid var(--line);padding-bottom:1rem;margin:0 0 1.4rem}
 input[type=search]{width:100%;padding:.7rem .9rem;font:1rem system-ui,sans-serif;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
 .filtros{display:flex;gap:.6rem;flex-wrap:wrap;margin:.8rem 0 1.4rem;font:.9rem system-ui,sans-serif}.filtros label{cursor:pointer}
 h2.anio{font-size:1.3rem;border-bottom:1px solid var(--line);margin:2rem 0 .6rem;padding-bottom:.2rem}
 ul.lista{list-style:none;padding:0;margin:0}ul.lista li{padding:.35rem 0;display:flex;gap:.8rem;align-items:baseline}
 .f{flex:0 0 5.2rem;color:var(--mut);font:.82rem system-ui,sans-serif}.b{font:.7rem system-ui,sans-serif;color:var(--mut);border:1px solid var(--line);border-radius:4px;padding:0 .3rem;margin-left:.4rem}
 .tag{font:.75rem system-ui,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:.05rem .55rem;margin-right:.3rem;color:var(--mut)}
+p.tags{margin:0 0 1.6rem}
 nav.pie{margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem;font:.95rem system-ui,sans-serif}
 </style><main>
 <header class="site"><a href="../index.html">← Todos los textos</a></header>
 <article><h1>UNKLE</h1><p class="nota">Publicada el 24 de abril de 2019 en Otro pinche blog de fútbol; reescrita después para iFreedoms (hacia 2022). También en Amplitud Sonora (26 de octubre de 2024).</p>
-<p><span class="tag">Massive Attack</span><span class="tag">Editors</span><span class="tag">UNKLE</span><span class="tag">The Verve</span><span class="tag">Stone Roses</span><span class="tag">Mark Lanegan</span><span class="tag">Nick Cave</span><span class="tag">Radiohead</span><span class="tag">QOTSA</span><span class="tag">Pulp</span><span class="tag">James Lavelle</span></p><p>Hay un concepto que los aficionados al rock tenemos muy arraigado, la idea necesaria de tener una banda o grupo y realizar presentaciones en vivo de manera constante, consideramos fundamentales estas variables para cualquier proyecto, por efímero que sea.</p>
+<p class="tags"><span class="tag">Massive Attack</span><span class="tag">Editors</span><span class="tag">UNKLE</span><span class="tag">The Verve</span><span class="tag">Stone Roses</span><span class="tag">Mark Lanegan</span><span class="tag">Nick Cave</span><span class="tag">Radiohead</span><span class="tag">QOTSA</span><span class="tag">Pulp</span><span class="tag">James Lavelle</span></p><p>Hay un concepto que los aficionados al rock tenemos muy arraigado, la idea necesaria de tener una banda o grupo y realizar presentaciones en vivo de manera constante, consideramos fundamentales estas variables para cualquier proyecto, por efímero que sea.</p>
 <p><a href="../imagenes/op-UNKLE_JL.jpg"><img src="../imagenes/op-UNKLE_JL.jpg" /></a></p>
 <p><strong>UNKLE</strong> no es un grupo como tal y James Lavelle, el líder de este proyecto tampoco es el típico guía terco que solo busca expresar sus ideas mediante el uso de músicos contratados, lo que ha hecho, es más bien una suerte de resumen musical de los últimos 30 años; más ideas y colaboraciones que temas completos a los que solo se les añade una voz o un solo de un instrumento.</p>
 <p>Lavelle, fue fundador de <a href="https://www.mowaxplease.com/">Mo’Wax Records</a> (hay un excelente <a href="https://www.youtube.com/watch?v=76Op7MtBRSA">documental</a> sobre este sello discográfico) que a mediados de los 90’s se convirtió en uno de los más importantes para la cultura hip-hop en Reino Unido. El trabajo del sello incluso catapultó en parte los trabajos de <a href="https://student.cc.uoc.gr/uploadFiles/181-%CE%A0%CE%9F%CE%93%CE%9A329/graffiti%20subculture.pdf">artistas gráficos</a> y <a href="https://hypebeast.com/2017/5/james-lavelle-bape-supreme-collection">textiles</a> en Londres y Nueva York a finales del siglo pasado.</p>
@@ -26,208 +35,5 @@ nav.pie{margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem;font:.
 <p>Después el proyecto paró como tal por unos años, Lavelle se dedicó más al arte, a curar instalaciones, a producir piezas sonoras, incluso participó en una exposición dedicada a Stanley Kubrick con la venia y aprobación de su viuda. Una vida casi nada envidiable.</p>
 <p>En 2017 y aprovechando el crecimiento de las herramientas de “crowd-funding” decidió regresar al estudio y revivir los proyectos de <strong>UNKLE</strong>, creando una trilogía, inconclusa a la fecha, pero que ya rindió dos frutos llamadas <em><a href="https://open.spotify.com/album/5fUYWTb0xPV7oUzVqvU1bH?si=9kmGODGcTP6ghLeUGS9PsA">The Road</a></em> y <em><a href="https://open.spotify.com/album/5HnywhepRUiWBiBqJ7Xs5k?si=dJPxWa2ZSFyP7mcINjBxBA">The Road Part II/Lost Highway</a></em>, con nuevos y variados invitados. Parece no estar quieto nunca, incluso colaboró en el <a href="https://open.spotify.com/track/4w5bq4gcfDFCXJrrH7g1Ok?si=5Ml5fVWBS02MzVJfoylzOQ">soundtrack</a> que se preparó para ROMA, la película de Alfonso Cuarón.</p>
 <p>Así que alisten sus oídos para escuchar un poco de todo dentro de un solo objeto. <strong>UNKLE</strong>, sí es el vehículo de <a href="https://www.youtube.com/watch?v=nKPgfC0KG5A">James Lavelle</a>, pero a diferencia de otros artistas, él presta las llaves, no solo conduce.</p>
-<p><img src="../imagenes/op-remotas-en-843c69.jpg" alt="This Is UNKLE cover" /></p>
-<p>This Is UNKLE·Spotify</p>
-<ol type="1">
-<li><p>1</p>
-<h3 id="lonely-soul">Lonely Soul</h3>
-<h4 id="unkle-richard-ashcroft">UNKLE, Richard Ashcroft</h4>
-<p>08:53</p></li>
-<li><p>2</p>
-<h3 id="only-you---me-remix">Only You - &amp;ME Remix</h3>
-<h4 id="unkle-miink-wil-malone-keinemusik-me">UNKLE, Miink, Wil Malone, Keinemusik, &amp;ME</h4>
-<p>07:14</p></li>
-<li><p>3</p>
-<h3 id="in-a-state">In A State</h3>
-<h4 id="unkle">UNKLE</h4>
-<p>06:57</p></li>
-<li><p>4</p>
-<h3 id="touch-me-feat-liela-moss">Touch Me (feat. Liela Moss)</h3>
-<h4 id="unkle-liela-moss">UNKLE, Liela Moss</h4>
-<p>05:57</p></li>
-<li><p>5</p>
-<h3 id="rabbit-in-your-headlights">Rabbit in Your Headlights</h3>
-<h4 id="unkle-thom-yorke">UNKLE, Thom Yorke</h4>
-<p>06:16</p></li>
-<li><p>6</p>
-<h3 id="armour-rōnin-dub">Ar.Mour (Rōnin Dub)</h3>
-<h4 id="unkle-miink">UNKLE, Miink</h4>
-<p>07:21</p></li>
-<li><p>7</p>
-<h3 id="burn-my-shadow">Burn My Shadow</h3>
-<h4 id="unkle-1">UNKLE</h4>
-<p>04:57</p></li>
-<li><p>8</p>
-<h3 id="peace-of-me-unkle-reconstruction---edit">Peace Of Me (UNKLE Reconstruction) - Edit</h3>
-<h4 id="morcheeba-unkle-oscar-worldpeace">Morcheeba, UNKLE, Oscar #Worldpeace</h4>
-<p>03:46</p></li>
-<li><p>9</p>
-<h3 id="bloodstain">Bloodstain</h3>
-<h4 id="unkle-alice-temple">UNKLE, Alice Temple</h4>
-<p>05:56</p></li>
-<li><p>10</p>
-<h3 id="the-answer-feat-big-in-japan-baltimore---trentemøller-remix">The Answer (feat. Big In Japan) [Baltimore] - Trentemøller Remix</h3>
-<h4 id="unkle-big-in-japan">UNKLE, Big In Japan</h4>
-<p>05:50</p></li>
-<li><p>11</p>
-<h3 id="looking-for-the-rain">Looking for the Rain</h3>
-<h4 id="unkle-mark-lanegan-eska">UNKLE, Mark Lanegan, ESKA</h4>
-<p>06:01</p></li>
-<li><p>12</p>
-<h3 id="reign">Reign</h3>
-<h4 id="unkle-ian-brown">UNKLE, Ian Brown</h4>
-<p>05:32</p></li>
-<li><p>13</p>
-<h3 id="unreal">Unreal</h3>
-<h4 id="unkle-2">UNKLE</h4>
-<p>05:08</p></li>
-<li><p>14</p>
-<h3 id="one---unkle-reconstruction-mixed">One - UNKLE Reconstruction (Mixed)</h3>
-<h4 id="planet-of-souls-lily-papas-unkle">Planet Of Souls, Lily Papas, UNKLE</h4>
-<p>07:44</p></li>
-<li><p>15</p>
-<h3 id="catch-me-when-i-fall-rōnin-vocal-mix">Catch Me When I Fall (Rōnin Vocal Mix)</h3>
-<h4 id="unkle-callum-finn">UNKLE, Callum Finn</h4>
-<p>10:45</p></li>
-<li><p>16</p>
-<h3 id="with-you-in-my-head-feat-the-black-angels">With You in My Head (feat. The Black Angels)</h3>
-<h4 id="unkle-3">UNKLE</h4>
-<p>05:11</p></li>
-<li><p>17</p>
-<h3 id="be-there">Be There</h3>
-<h4 id="unkle-ian-brown-1">UNKLE, Ian Brown</h4>
-<p>05:16</p></li>
-<li><p>18</p>
-<h3 id="keys-to-the-kingdom">Keys to the Kingdom</h3>
-<h4 id="unkle-4">UNKLE</h4>
-<p>04:45</p></li>
-<li><p>19</p>
-<h3 id="on-my-knees-feat-michael-kiwanuka">On My Knees (feat. Michael Kiwanuka)</h3>
-<h4 id="unkle-michael-kiwanuka">UNKLE, Michael Kiwanuka</h4>
-<p>05:28</p></li>
-<li><p>20</p>
-<h3 id="eye-for-an-eye">Eye for an Eye</h3>
-<h4 id="unkle-5">UNKLE</h4>
-<p>05:45</p></li>
-<li><p>21</p>
-<h3 id="unkle-main-title-theme">U.N.K.L.E. Main Title Theme</h3>
-<h4 id="unkle-6">UNKLE</h4>
-<p>03:24</p></li>
-<li><p>22</p>
-<h3 id="when-things-explode">When Things Explode</h3>
-<h4 id="unkle-7">UNKLE</h4>
-<p>05:32</p></li>
-<li><p>23</p>
-<h3 id="feel-more--with-less-rōnin-reconstruction">Feel More / With Less (Rōnin Reconstruction)</h3>
-<h4 id="unkle-liela-moss-1">UNKLE, Liela Moss</h4>
-<p>07:12</p></li>
-<li><p>24</p>
-<h3 id="invasion">Invasion</h3>
-<h4 id="unkle-8">UNKLE</h4>
-<p>05:13</p></li>
-<li><p>25</p>
-<h3 id="the-little-things---unkle-variation">The Little Things - UNKLE Variation</h3>
-<h4 id="danny-elfman-unkle">Danny Elfman, UNKLE</h4>
-<p>04:13</p></li>
-<li><p>26</p>
-<h3 id="hold-my-hand">Hold My Hand</h3>
-<h4 id="unkle-9">UNKLE</h4>
-<p>05:01</p></li>
-<li><p>27</p>
-<h3 id="days-and-nights--reprise-rōnin-re-edit">Days and Nights / Reprise (Rōnin Re-Edit)</h3>
-<h4 id="unkle-dhani-harrison">UNKLE, Dhani Harrison</h4>
-<p>07:24</p></li>
-<li><p>28</p>
-<h3 id="the-way-back-home-rōnin--original">The Way Back Home (Rōnin / Original)</h3>
-<h4 id="unkle-10">UNKLE</h4>
-<p>04:47</p></li>
-<li><p>29</p>
-<h3 id="farewell">Farewell</h3>
-<h4 id="unkle-ysée-eska-elliott-power-keaton-henson-liela-moss-miink-dhani-harrison-steven-young">UNKLE, YSÉE, ESKA, Elliott Power, Keaton Henson, Liela Moss, Miink, Dhani Harrison, Steven Young</h4>
-<p>06:16</p></li>
-<li><p>30</p>
-<h3 id="restless">Restless</h3>
-<h4 id="unkle-11">UNKLE</h4>
-<p>05:04</p></li>
-<li><p>31</p>
-<h3 id="the-other-side-rōnin-def-mix">The Other Side (Rōnin Def Mix)</h3>
-<h4 id="unkle-tom-smith">UNKLE, Tom Smith</h4>
-<p>03:45</p></li>
-<li><p>32</p>
-<h3 id="hellogoodbye-uncool-feat-unkle">Hello/Goodbye (Uncool) [feat. Unkle]</h3>
-<h4 id="lupe-fiasco-unkle">Lupe Fiasco, UNKLE</h4>
-<p>04:26</p></li>
-<li><p>33</p>
-<h3 id="instability-closer-than-you-will-ever-be-rōnin--original">Instability: Closer Than You Will Ever Be (Rōnin / Original)</h3>
-<h4 id="unkle-callum-finn-1">UNKLE, Callum Finn</h4>
-<p>05:42</p></li>
-<li><p>34</p>
-<h3 id="in-a-sunrise">In A Sunrise</h3>
-<h4 id="unkle-12">UNKLE</h4>
-<p>09:29</p></li>
-<li><p>35</p>
-<h3 id="if-we-dont-make-it-rōnin-throwdown">If We Don’t Make It (Rōnin Throwdown)</h3>
-<h4 id="unkle-13">UNKLE</h4>
-<p>06:24</p></li>
-<li><p>36</p>
-<h3 id="broken">Broken</h3>
-<h4 id="unkle-14">UNKLE</h4>
-<p>04:42</p></li>
-<li><p>37</p>
-<h3 id="exodus-rōnin--revisited">Exodus (Rōnin / Revisited)</h3>
-<h4 id="unkle-eska">UNKLE, ESKA</h4>
-<p>06:22</p></li>
-<li><p>38</p>
-<h3 id="glasshouse-feat-julia-church---unkle-reconstruction">Glasshouse (feat. Julia Church) - UNKLE Reconstruction</h3>
-<h4 id="tinlicker-unkle-julia-church">Tinlicker, UNKLE, Julia Church</h4>
-<p>05:22</p></li>
-<li><p>39</p>
-<h3 id="inside">Inside</h3>
-<h4 id="unkle-15">UNKLE</h4>
-<p>07:22</p></li>
-<li><p>40</p>
-<h3 id="lets-all-pray-for-this-world---unkle-reconstruction">Let's All Pray For This World - UNKLE Reconstruction</h3>
-<h4 id="perry-farrell-unkle">Perry Farrell, UNKLE</h4>
-<p>07:48</p></li>
-<li><p>41</p>
-<h3 id="heaven">Heaven</h3>
-<h4 id="unkle-16">UNKLE</h4>
-<p>06:58</p></li>
-<li><p>42</p>
-<h3 id="nothing-to-give">Nothing to Give</h3>
-<h4 id="unkle-miink-elliott-power">UNKLE, Miink, Elliott Power</h4>
-<p>03:51</p></li>
-<li><p>43</p>
-<h3 id="what-are-you-to-me">What Are You To Me?</h3>
-<h4 id="unkle-17">UNKLE</h4>
-<p>06:52</p></li>
-<li><p>44</p>
-<h3 id="sunrise-always-comes-around">Sunrise (Always Comes Around)</h3>
-<h4 id="unkle-liela-moss-2">UNKLE, Liela Moss</h4>
-<p>06:13</p></li>
-<li><p>45</p>
-<h3 id="cowboys-or-indians">Cowboys or Indians</h3>
-<h4 id="unkle-18">UNKLE</h4>
-<p>08:40</p></li>
-<li><p>46</p>
-<h3 id="ever-rest">Ever Rest</h3>
-<h4 id="unkle-19">UNKLE</h4>
-<p>04:21</p></li>
-<li><p>47</p>
-<h3 id="even-balance">Even Balance</h3>
-<h4 id="unkle-20">UNKLE</h4>
-<p>00:45</p></li>
-<li><p>48</p>
-<h3 id="arms-length">Arms Length</h3>
-<h4 id="unkle-elliott-power-miink-callum-finn">UNKLE, Elliott Power, Miink, Callum Finn</h4>
-<p>04:56</p></li>
-<li><p>49</p>
-<h3 id="drums-of-death">Drums of Death</h3>
-<h4 id="unkle-21">UNKLE</h4>
-<p>02:08</p></li>
-<li><p>50</p>
-<h3 id="follow-me-down">Follow Me Down</h3>
-<h4 id="unkle-22">UNKLE</h4>
-<p>04:23</p></li>
-</ol>
+<div class="embed spotify"><iframe src="https://open.spotify.com/embed/playlist/37i9dQZF1DZ06evO1mfCJD" height="352" loading="lazy" allow="encrypted-media" title="Reproductor de Spotify"></iframe></div><p class="abrir"><a href="https://open.spotify.com/playlist/37i9dQZF1DZ06evO1mfCJD">▶ Escuchar en Spotify</a></p>
 </article><nav class="pie"><a href="../index.html">← Todos los textos</a></nav></main></html>
